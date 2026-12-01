@@ -1,5 +1,8 @@
 store/*.db
-store/*.db-wal
 store/*.db-shm
+store/*.db-wal
+
+node_modules
+dist
 
 .claude
