@@ -85,7 +85,7 @@ import Grocery from "@/components/Grocery.vue";
 import Entry from "@/components/Entry.vue";
 import ThemeSwitcher from "@/components/ThemeSwitcher.vue";
 import { SERVER_URL } from "@/main";
-import { apiFetch, AuthRedirectError } from "@/services/api";
+import { apiFetch } from "@/services/api";
 import * as offlineQueue from "@/services/offlineQueue";
 import * as cache from "@/services/groceriesCache";
 import { useOnline } from "@/composables/useOnline";
@@ -130,7 +130,6 @@ async function fetchGroceries() {
         allGroceries.value = mergePending(fresh, queue.creates);
         pendingCount.value = offlineQueue.totalPending(queue);
     } catch (error: any) {
-        if (error instanceof AuthRedirectError) return;
         if (!online.value) return;
         errorMessage.value = `Error: Fetching Groceries : ${error.message}`;
     }
