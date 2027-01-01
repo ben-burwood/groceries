@@ -24,7 +24,7 @@
     "@tsconfig/node24": "^24.0.4",
     "@types/node": "^26.6.11",
     "@vite-pwa/assets-generator": "^1.0.4",
-    "@vitejs/plugin-vue": "^6.0.3",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "daisyui": "^5.8.3",
     "npm-run-all2": "^9.1.0",
