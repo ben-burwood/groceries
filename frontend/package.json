@@ -23,7 +23,7 @@
   "devDependencies": {
     "@tsconfig/node24": "^24.0.6",
     "@types/node": "^26.6.11",
-    "@vite-pwa/assets-generator": "^1.0.4",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "daisyui": "^5.8.3",
